@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
 import { site } from '@/lib/site';
 import { services } from '@/lib/services';
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' });
 const grotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', display: 'swap' });
@@ -105,6 +106,7 @@ export default function RootLayout({ children }) {
         <main id="main">{children}</main>
         <Footer />
         <JsonLd data={orgSchema} />
+        <Analytics />
       </body>
     </html>
   );
